@@ -1,3 +1,4 @@
+from django.core.validators import MinValueValidator
 from django.db import models
 
 # Create your models here.
@@ -14,6 +15,8 @@ class Category(models.Model):
 class Recipe(models.Model):
     title = models.CharField("заглавие", max_length=200)
     ingredients = models.CharField("съставки", max_length= 500)
+    cooking_time = models.IntegerField("време за готвене (мин)", validators=[MinValueValidator(1)])
+    category = models.ForeignKey(Category, on_delete=models.PROTECT, related_name="recipes", verbose_name="категория")
 
 
 

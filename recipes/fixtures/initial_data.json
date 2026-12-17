@@ -1,0 +1,57 @@
+[
+  {"model": "recipes.category", "pk": 1, "fields": {"name": "Салати"}},
+  {"model": "recipes.category", "pk": 2, "fields": {"name": "Супи"}},
+  {"model": "recipes.category", "pk": 3, "fields": {"name": "Основни ястия"}},
+  {"model": "recipes.category", "pk": 4, "fields": {"name": "Закуски"}},
+  {"model": "recipes.category", "pk": 5, "fields": {"name": "Десерти"}},
+  {
+    "model": "recipes.recipe",
+    "pk": 1,
+    "fields": {
+      "title": "Шопска салата",
+      "ingredients": "Домати\nКраставица\nЧушка\nСирене",
+      "cooking_time": 15,
+      "category": 1
+    }
+  },
+  {
+    "model": "recipes.recipe",
+    "pk": 2,
+    "fields": {
+      "title": "Таратор",
+      "ingredients": "Кисело мляко\nКраставица\nКопър\nЧесън",
+      "cooking_time": 10,
+      "category": 2
+    }
+  },
+  {
+    "model": "recipes.recipe",
+    "pk": 3,
+    "fields": {
+      "title": "Ориз със зеленчуци",
+      "ingredients": "Ориз\nМорков\nЧушка\nГрах",
+      "cooking_time": 35,
+      "category": 3
+    }
+  },
+  {
+    "model": "recipes.recipe",
+    "pk": 4,
+    "fields": {
+      "title": "Палачинки",
+      "ingredients": "Яйца\nМляко\nБрашно",
+      "cooking_time": 25,
+      "category": 4
+    }
+  },
+  {
+    "model": "recipes.recipe",
+    "pk": 5,
+    "fields": {
+      "title": "Печени ябълки",
+      "ingredients": "Ябълки\nМед\nКанела\nОрехи",
+      "cooking_time": 30,
+      "category": 5
+    }
+  }
+]
